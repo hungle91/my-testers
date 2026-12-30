@@ -437,5 +437,22 @@
       "font_scale": 1.0,
       "theme": "dark"
     }
+  },
+  {
+    "id": "lan_ios",
+    "platform": "ios",
+    "profile": "Nhân viên văn phòng 30 tuổi, không rành công nghệ",
+    "goal": "Dùng thử các chức năng chính của app",
+    "locale": "vi-VN",
+    "geo": [
+      21.0285,
+      105.8542
+    ],
+    "device": {
+      "simulator": "iPhone SE (3rd generation)",
+      "ios": 18,
+      "text_size": "large",
+      "theme": "light"
+    }
   }
 ]
